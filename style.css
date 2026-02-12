@@ -1,0 +1,353 @@
+/* 786 */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* Navbar Start */
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1000;
+    height: 60px;
+    border-bottom: 1px solid white;
+}
+/* Navber End */
+
+
+/* Nav-Container Start */
+.nav-container{
+    width: 90%;
+    margin: auto;
+    padding: 14px 0;
+    line-height: 40px;
+}
+/* Nav-Container End */
+
+
+/* Logo Start*/
+.logo{
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd369;
+    width: 50%;
+}
+/* Logo End */
+
+
+/* Navbar-Texts Start*/
+.nav-links{
+    display: inline-block;
+    text-align: right;
+    width: 49%;
+    vertical-align: middle;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #FFF1C1;
+    font-size: 14px;
+    margin-left: 10px;
+}
+/* Navbar-texts End */
+
+
+/* Hero Section */  
+.hero{
+    height: 100vh;
+    background-image: url("https://miro.medium.com/v2/resize:fit:2000/0*JpG3mgDOUWhA8MXT");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+/* Hero Section End */
+
+
+/* Overlay  Start*/
+.overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+}
+/* Overlay End */
+
+
+/* Hero inner Start */
+.hero-inner{
+    position: relative;
+    top: 35%;
+    width: 85%;
+    margin: auto;
+
+}
+
+/* Hero-left-side-image */
+
+.hero-left{
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.hero-left img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffd369;
+    box-shadow: 4px 4px 15px #ffd369;
+}
+
+/* Hero Right Side Content */
+
+.hero-right{
+    display: inline-block;
+    width: 55%;
+    vertical-align: middle;
+    color: white;
+    padding-left: 40px;
+
+}
+.hero-right h1{
+    font-size: 48px;
+    margin-bottom: 6px;
+}
+.hero-right h2{
+    font-size: 22px;
+    color: #ffd369;
+    margin-bottom: 16px;
+}
+.hero-right p{
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.8;
+    opacity: 0.8;
+}
+/* Hero Inner End */
+
+
+/* Services Start */
+
+.services{
+    /* padding: 80px 12%; */
+    padding-top: 120px;
+    padding-bottom: 40px;
+    padding-left: 12%;
+    padding-right: 12%;
+    text-align: center;
+}
+.services h2{
+    background-color: #ffd555;
+    font-size: 40px;
+    width: 50%;
+    margin: auto;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #000000;
+    padding: 10px;
+}
+.services p{
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+.Section-sub{
+    margin-top: 20px !important;   
+}
+.services-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 1px solid #ffd369;
+    padding: 28px 22px;
+    height: 150px;
+    font-size: 16px;
+    vertical-align: middle;
+
+}
+
+.services-card h3{
+    font-size: 21px;
+
+}
+.services-card p{
+    font-size: 15px;
+}
+.services-card:hover{
+    box-shadow: 1px 1px 50px gray;
+    scale: inherit;
+    border: 3px solid rgb(141, 124, 124);
+    background-color: white;
+}
+
+/* Services End */
+
+/* Portfolio */
+
+.portfolio{
+    padding: 80px 12%;
+    text-align: center;
+
+}
+.portfolio h1{
+    background-color: #ffd555;
+    font-size: 40px;
+    width: 50%;
+    margin: auto;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #000000;
+    padding: 10px;
+    text-transform: uppercase;
+}
+.portfolio-sub{
+    margin-top: 30px;
+    color: #ffd369;
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+.portfolio-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 2px solid #ffd369;
+    padding: 2px;
+}
+.portfolio-img{
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.p1,.p2,.p3,.p4,.p5,.p6{
+    background-image: url(https://images.unsplash.com/photo-1704717700477-69f9509f9af2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.portfolio-card h3{
+    padding: 20px 14px 14px;
+    color: white;
+    font-size: 30px;
+}
+.about {
+    padding: 80px 10%;
+}
+
+.about h1 {
+    background-color: #ffd555;
+    font-size: 40px;
+    width: 220px;
+    margin: auto;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #000000;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+.about-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 5rem;
+}
+
+.about-left img {
+    width: 25rem;
+    height: 25rem;
+    border-radius: 10px;
+}
+.about-right h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.about-right p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.about-btn {
+    padding: 10px 20px;
+    background: #ffd369;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contact{
+    padding: 80px 10%;
+}
+.contact h2{
+    background-color: #ffd555;
+    font-size: 40px;
+    width: 260px;
+    margin: auto;
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #000000;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+.contact-info{
+    width: 50%;
+    /* border: 1px solid black; */
+    margin: auto;
+    margin-top: 5rem;
+    height: 30vh;
+}
+
+.txt{
+    width: 80%;
+    height: 1.7rem;
+    margin: 20px 35px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    border-radius: 2px;
+    border-bottom: 2px solid #bc8402;
+    padding-left: 15px;
+    
+}
+.btn{
+    width: 80%;
+    height: 2.5rem;
+    margin: 15px 35px;
+    border-radius: 5px;
+   background: linear-gradient(135deg,#e7b00c 1%,#e0a00b 50%,
+    #bc8402 100%);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:500;
+    letter-spacing: 2px;
+    color: white;
+    font-size: 22px;
+}
+.txt:focus{
+    outline: none;
+}
+::placeholder{
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
